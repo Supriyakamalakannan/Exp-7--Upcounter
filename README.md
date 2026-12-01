@@ -19,12 +19,14 @@ else if (en) count <= count + 1;   // increments, wraps 1111 -> 0000
 else count <= count;                // holds present value
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 142044" src="https://github.com/user-attachments/assets/76773ba2-4a28-4a79-8539-a96223639a19" />
 
 
 
 ## Testbench Program
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 142230" src="https://github.com/user-attachments/assets/79a260b2-d286-44f0-8431-b4e3b2320aa8" />
 
 
 ## Operation / Truth Table
@@ -89,6 +91,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 142440" src="https://github.com/user-attachments/assets/4a698bf9-2590-4362-828d-8a1b1ca65bd5" />
 
 
 ## Viva-Voce Questions
